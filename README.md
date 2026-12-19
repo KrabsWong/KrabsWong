@@ -55,11 +55,11 @@
 
 **2026-12-19** · [vibe-research.pages.dev](https://vibe-research.pages.dev) · [KrabsWong/vibe-research](https://github.com/KrabsWong/vibe-research)
 
-1. **[Persistent 模式：从控制模型思考多久，到让模型自己决定何时值得思考](https://vibe-research.pages.dev/research/x-chengyongru-persistent-x-8ed1ccb4d4e6/readme/)** · 2026-12-19  
+1. **[上下文压缩的工程全貌：从 KV Cache 前缀匹配到滚动摘要](https://vibe-research.pages.dev/research/x-chengyongru-ok-x-14b62f6d9d2a/readme/)** · 2026-12-19  
+   拆解一篇关于 LLM Agent 上下文压缩的长文：为什么滑动窗口会摧毁 KV Cache、如何用“追加式摘要”蹭到…
+
+2. **[Persistent 模式：从控制模型思考多久，到让模型自己决定何时值得思考](https://vibe-research.pages.dev/research/x-chengyongru-persistent-x-8ed1ccb4d4e6/readme/)** · 2026-12-19  
    拆解 OpenAI Responses API 中 persistent reasoning 模式的设计逻辑：为何长度上限与 reasoning…
 
-2. **[LLM 后训练与强化学习：从零讲起的机制、数字与失效模式](https://vibe-research.pages.dev/research/x-shani-singh-llm-post-training-and-rl-from-the-ground-up-in-depth-x-234f46c2b696/readme/)** · 2026-12-19  
+3. **[LLM 后训练与强化学习：从零讲起的机制、数字与失效模式](https://vibe-research.pages.dev/research/x-shani-singh-llm-post-training-and-rl-from-the-ground-up-in-depth-x-234f46c2b696/readme/)** · 2026-12-19  
    一份以 Qwen2.5-0.5B 小规模实验为据的后训练/RL 深度指南精读：拆解 SFT、奖励模型与 beta、RLVR 验…
-
-3. **[多智能体为何必要：上下文分治、信息密度与分布式协作](https://vibe-research.pages.dev/research/why-we-need-multi-agents-6dee83e792bc/readme/)** · 2026-12-14  
-   从信息论与函数逼近论出发，论证多智能体的本质是上下文分治而非并行加速，并梳理其分布式系统代价…
