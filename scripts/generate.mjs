@@ -7,14 +7,19 @@ import { fileURLToPath } from 'node:url';
 const README_PATH = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', 'README.md');
 const SITE = 'https://tldr-24.krabs.wang', ISSUES_URL = `${SITE}/api/v1/issues.json`;
 const REPO_URL = 'https://github.com/KrabsWong/tldr-hackernews-24';
+const RESEARCH_SITE = 'https://vibe-research.pages.dev';
+const RESEARCH_REPO_URL = 'https://github.com/KrabsWong/vibe-research';
+const RESEARCH_RSS = `${RESEARCH_SITE}/rss.xml`;
+const RESEARCH_COUNT = 3;
 const MAX_UNITS = 96, TOP_COUNT = 5;
 const QUOTE =
   '艰苦奋斗、勤劳勇敢、自强不息自古以来就是我们民族精神的重要内容。  \n' +
   '> 几千年来，正是依靠这种艰苦奋斗精神，中华民族才历经沧桑而不衰，巍然屹立于世界民族之林。';
 
-const fetchText = async (url) => {
+const fetchText = async (url, { headers = {} } = {}) => {
   const response = await fetch(url, {
-    signal: AbortSignal.timeout(10000), headers: { 'user-agent': 'KrabsWong-profile-readme/2.0' },
+    signal: AbortSignal.timeout(10000),
+    headers: { 'user-agent': 'KrabsWong-profile-readme/2.0', ...headers },
   });
   if (!response.ok) throw new Error(`GET ${url} -> HTTP ${response.status}`);
   return response.text();
@@ -121,6 +126,52 @@ async function loadIssue() {
     headlines: Array.isArray(issue.headlines) ? issue.headlines : [], stories };
 }
 
+const xmlText = (value) => {
+  const raw = String(value ?? '').trim();
+  const cdata = /^<!\[CDATA\[([\s\S]*?)\]\]>$/.exec(raw);
+  const unwrapped = cdata ? cdata[1] : raw;
+  return clean(clean(unwrapped).replace(/<[^>]*>/g, ' '));
+};
+
+async function loadResearchFromRss() {
+  const xml = await fetchText(RESEARCH_RSS);
+  const items = [...xml.matchAll(/<item\b[^>]*>([\s\S]*?)<\/item>/gi)]
+    .map((match) => {
+      const block = match[1].replace(/<content:encoded>[\s\S]*?<\/content:encoded>/gi, '');
+      const pick = (tag) => {
+        const found = new RegExp(`<${tag}\\b[^>]*>([\\s\\S]*?)<\\/${tag}>`, 'i').exec(block);
+        return found ? xmlText(found[1]) : '';
+      };
+      const url = pick('link');
+      const timestamp = Date.parse(pick('pubDate'));
+      return {
+        title: pick('title'), description: pick('description'), url,
+        date: Number.isFinite(timestamp) ? new Date(timestamp).toISOString().slice(0, 10) : '',
+        timestamp: Number.isFinite(timestamp) ? timestamp : 0,
+      };
+    })
+    .filter((item) => /\/research\//.test(item.url) && isHttp(item.url) && item.title)
+    .sort((a, b) => b.timestamp - a.timestamp)
+    .slice(0, RESEARCH_COUNT)
+    .map(({ timestamp, ...item }) => item);
+  if (items.length === 0) throw new Error('no research items parsed from RSS');
+  return items;
+}
+
+async function loadResearch() {
+  return loadResearchFromRss();
+}
+
+function researchLine(item, number) {
+  const label = mdText(item.title || 'Untitled');
+  const title = isHttp(item.url) ? `[${label}](${mdUrl(item.url)})` : label;
+  const date = item.date ? ` · ${item.date}` : '';
+  const head = `${number}. **${title}**${date}`;
+  const summary = truncate(item.description);
+  if (!summary) return head;
+  return `${head}  \n${' '.repeat(String(number).length + 2)}${mdText(summary)}`;
+}
+
 function storyLine(story, number, withSummary) {
   const label = mdText(story.titleZh || story.englishTitle || 'Untitled');
   const title = isHttp(story.articleUrl) ? `[${label}](${mdUrl(story.articleUrl)})` : label;
@@ -130,23 +181,29 @@ function storyLine(story, number, withSummary) {
   return `${head}  \n${' '.repeat(String(number).length + 2)}${mdText(story.summary)}`;
 }
 
-function buildReadme(issue) {
+function buildReadme(issue, research) {
   const top = issue.stories.slice(0, TOP_COUNT);
   const rest = issue.stories.slice(TOP_COUNT);
   const details = rest.length > 0 ? [
     '', '<details>', `<summary>查看更多今日条目（共 ${issue.stories.length} 篇）</summary>`, '',
     rest.map((story, i) => storyLine(story, i + TOP_COUNT + 1, false)).join('\n'), '', '</details>',
   ] : [];
+  const latestResearchDate = research.map((item) => item.date).filter(Boolean).sort().at(-1) || '';
+  const researchSection = research.length > 0 ? [
+    '', '### Latest on Vibe Research', '',
+    `${latestResearchDate ? `**${latestResearchDate}** · ` : ''}[vibe-research.pages.dev](${RESEARCH_SITE}) · [KrabsWong/vibe-research](${RESEARCH_REPO_URL})`, '',
+    research.map((item, i) => researchLine(item, i + 1)).join('\n\n'),
+  ] : [];
   return [`> ${QUOTE}`, '', '### Today on Hacker News', '',
     `**${issue.date}** · [tldr-24.krabs.wang](${SITE}) · [KrabsWong/tldr-hackernews-24](${REPO_URL})`, '',
-    top.map((story, i) => storyLine(story, i + 1, true)).join('\n\n'), ...details,
+    top.map((story, i) => storyLine(story, i + 1, true)).join('\n\n'), ...details, ...researchSection,
   ].join('\n').replace(/\n{3,}/g, '\n\n').trimEnd() + '\n';
 }
 
 try {
-  const issue = await loadIssue();
-  await writeFile(README_PATH, buildReadme(issue), 'utf8');
-  console.log(`Generated README.md: ${issue.date} · ${issue.stories.length} stories`);
+  const [issue, research] = await Promise.all([loadIssue(), loadResearch()]);
+  await writeFile(README_PATH, buildReadme(issue, research), 'utf8');
+  console.log(`Generated README.md: ${issue.date} · ${issue.stories.length} stories · ${research.length} research items`);
 } catch (error) {
   console.error('[generate]', error.message);
   process.exitCode = 1;
