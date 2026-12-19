@@ -3,50 +3,50 @@
 
 ### Today on Hacker News
 
-**2026-12-17** · [tldr-24.krabs.wang](https://tldr-24.krabs.wang) · [KrabsWong/tldr-hackernews-24](https://github.com/KrabsWong/tldr-hackernews-24)
+**2026-12-18** · [tldr-24.krabs.wang](https://tldr-24.krabs.wang) · [KrabsWong/tldr-hackernews-24](https://github.com/KrabsWong/tldr-hackernews-24)
 
-1. **[C-22法案的通过是代际错误](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake)** · [HN](https://news.ycombinator.com/item?id=50936183)  
-   OpenMedia批评加拿大众议院通过《合法访问法》（C-22），认为该法案赋予政府要求电子服务提供商记录用…
+1. **[安娜档案永存](https://murugappan.com/long-live-annas-archive/)** · [HN](https://news.ycombinator.com/item?id=50951237)  
+   作者对 Anna's Archive 被无限期下架表示愤怒，称其是史上最大的公共图书馆，并认为反盗版措施导致创…
 
-2. **[米斯特拉尔5纳米与闪存](https://mistral.ai/news/mistral-5/)** · [HN](https://news.ycombinator.com/item?id=50940325)  
-   Mistral AI 发布 Mistral 5 系列预览版模型 Nano 与 Flash，与 NVIDIA 及 Nemotron Coalition 合作开…
+2. **[安娜档案种子群分流](https://project-elyx.github.io/ATor/)** · [HN](https://news.ycombinator.com/item?id=50955002)  
+   ATor 是 Anna's Archive 种子群的实时健康仪表盘，按种子数将种子分为死亡、危急、濒危和健康等状态…
 
-3. **[告别Electron：Rune上的原生桌面与网页](https://opencode.ai/changelog/v2.6.0)** · [HN](https://news.ycombinator.com/item?id=50936753)  
-   OpenCode v2.6.0 将桌面端和嵌入式 Web UI 从 Electron 与 SolidJS 迁移到 Rune，宣称最高快 100 倍…
+3. **[现在一切都糟透了](https://enshittification.peng.ly/)** · [HN](https://news.ycombinator.com/item?id=50950460)  
+   该网站以“Enshittification Index”为名，按时间记录大型科技公司服务变差的事件，称已收录2,484条记录…
 
-4. **[Tell HN：询问华为GPU和本地模型时，Opus5.5的防护机制会被触发](https://news.ycombinator.com/item?id=50933107)** · [HN](https://news.ycombinator.com/item?id=50933107)  
-   评论认为，用户与AI服务商之间本质上是围绕效用和金钱的普通交易，企业提供产品服务以获利，用户不满…
+4. **[双子座氦气](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)** · [HN](https://news.ycombinator.com/item?id=50953587)  
+   Google DeepMind 发布 Gemini Helium，面向高吞吐工作流、并行子代理和复杂日常任务，在默认思考设置…
 
-5. **[问HN：谷歌无故停用了我公司的账单邮箱](https://news.ycombinator.com/item?id=50936177)** · [HN](https://news.ycombinator.com/item?id=50936177)  
-   Ask HN: Google disabled my company's billing mail out of the blue
+5. **[Anthropic的Rattle语言](https://github.com/anthropics/rattle)** · [HN](https://news.ycombinator.com/item?id=50953345)  
+   Anthropic 的 Rattle 是一个类 Rust 的依赖类型语言研究预览，仓库明确说明其未维护、不接受贡献，且…
 
 <details>
 <summary>查看更多今日条目（共 30 篇）</summary>
 
-6. [克劳德猜想](https://www.anthropic.com/conjectures) · [HN](https://news.ycombinator.com/item?id=50938868)
-7. [谷歌因涉嫌违反Gemini条款暂停了我们整个GCP项目](https://canarics.com/blog/google-suspended-our-gcp-project) · [HN](https://news.ycombinator.com/item?id=50938539)
-8. [米斯特拉尔5闪速版与纳米版](https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7) · [HN](https://news.ycombinator.com/item?id=50937919)
-9. [1Password自动填充泄露了姓名、邮箱及部分卡号](https://www.terra.security/blog/1leak-1password-autofill-leak) · [HN](https://news.ycombinator.com/item?id=50939439)
-10. [Spotify震惊发现他人无偿分发音乐](https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists) · [HN](https://news.ycombinator.com/item?id=50937717)
-11. [Keycloak身份验证绕过/账户接管漏洞](https://nvd.nist.gov/vuln/detail/cve-2026-127227) · [HN](https://news.ycombinator.com/item?id=50942394)
-12. [英国上议院将被选举产生的参议院取代](https://www.bbc.co.uk/news/live/c6n4e8gd77yrt) · [HN](https://news.ycombinator.com/item?id=50934614)
-13. [CVE-2026-128988：PHP shell转义绕过旧字符集——命令注入](https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp) · [HN](https://news.ycombinator.com/item?id=50936130)
-14. [问HN：有人担心圣诞节期间网络攻击会激增吗？](https://news.ycombinator.com/item?id=50933620) · [HN](https://news.ycombinator.com/item?id=50933620)
-15. [TikTok因“成瘾性设计”在欧洲被罚20亿美元创纪录](https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html) · [HN](https://news.ycombinator.com/item?id=50934184)
-16. [C-22法案设定了渥太华自身威胁评估所警告的数据目标](https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/) · [HN](https://news.ycombinator.com/item?id=50936494)
-17. [USB激光雷达](https://github.com/RemiFM/USB-LiDAR-VL53L9) · [HN](https://news.ycombinator.com/item?id=50937027)
-18. [Go 1.28 候选版本发布](https://go.dev/doc/go1.28) · [HN](https://news.ycombinator.com/item?id=50938897)
-19. [2026年11月安全事件技术分析](https://1password.com/blog/security-incident-technical-analysis-nov-2026) · [HN](https://news.ycombinator.com/item?id=50939388)
-20. [美国人口增长急剧下降，迁出人数超过迁入](https://www.bbc.com/news/articles/cq4gnn299rddo) · [HN](https://news.ycombinator.com/item?id=50938286)
-21. [谢尔盖·布林重塑谷歌](https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0) · [HN](https://news.ycombinator.com/item?id=50933214)
-22. [新Mistral模型](https://twitter.com/MistralAI/status/2133584867233268201) · [HN](https://news.ycombinator.com/item?id=50937281)
-23. [PHP 8.6.1、8.5.14、8.4.29、8.3.38、8.2.37（发布说明和 GitHub 问题）](https://news.ycombinator.com/item?id=50936068) · [HN](https://news.ycombinator.com/item?id=50936068)
-24. [AI公司直言不讳](https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud) · [HN](https://news.ycombinator.com/item?id=50943084)
-25. [32GB DDR5 RDIMM现货价格下跌约38%](https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high) · [HN](https://news.ycombinator.com/item?id=50940265)
-26. [木兰，欧洲运营的免费后量子证书颁发机构](https://blog.magnolia-ca.eu/hello/) · [HN](https://news.ycombinator.com/item?id=50942178)
-27. [全字母句悬赏已领取](https://www.pangram.com/blog/false-positive-bounty-update-2026) · [HN](https://news.ycombinator.com/item?id=50944080)
-28. [如果AI取代所有工作，人们整天将做什么？](https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day) · [HN](https://news.ycombinator.com/item?id=50935626)
-29. [基督教作为一种对齐技术](https://asteriskmag.com/issues/16/christianity-as-an-alignment-technology) · [HN](https://news.ycombinator.com/item?id=50935726)
-30. [Mojo v1.3.0](https://mojolang.org/releases/v1.3.0/) · [HN](https://news.ycombinator.com/item?id=50940786)
+6. [谎言、该死的谎言与AI基准测试](https://hamel.dev/blog/posts/benchmarks/) · [HN](https://news.ycombinator.com/item?id=50948647)
+7. [德国批准ISP保留IP地址](https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328) · [HN](https://news.ycombinator.com/item?id=50950000)
+8. [GPT‑Live‑1.2 全双工视频版](https://openai.com/index/introducing-gpt-live-1-2/) · [HN](https://news.ycombinator.com/item?id=50953208)
+9. [英国税务机构遭黑客攻击，未告知850万人数据被盗](https://therecord.media/british-tax-agency-hacked-and-never-told-victims) · [HN](https://news.ycombinator.com/item?id=50955223)
+10. [问HN：HN是否应该有自己的/meet页面？](https://news.ycombinator.com/item?id=50950472) · [HN](https://news.ycombinator.com/item?id=50950472)
+11. [Contabo被黑了。有多严重？他们也想知道](https://chalmovsky.com/posts/contabo) · [HN](https://news.ycombinator.com/item?id=50951711)
+12. [安娜档案馆关闭背后的讽刺](https://carette.xyz/posts/money_vs_justice/) · [HN](https://news.ycombinator.com/item?id=50950493)
+13. [Libjpeg-Turbo的未来](https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959) · [HN](https://news.ycombinator.com/item?id=50951802)
+14. [缪斯微光 1.5](https://dev.meta.ai/models/muse-glimmer) · [HN](https://news.ycombinator.com/item?id=50957517)
+15. [路易吉·曼吉奥内因杀害医疗保险首席执行官被判35年监禁](https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/) · [HN](https://news.ycombinator.com/item?id=50957554)
+16. [Swarmholler：离线搜索安娜档案及其他图书和论文目录](https://github.com/emberian/swarmholler) · [HN](https://news.ycombinator.com/item?id=50954980)
+17. [Show HN：单张 RTX 3090 上 Mistral 5 Nano（95B）达到 107.9 tok/s](https://github.com/V3sr/chonk.cpp) · [HN](https://news.ycombinator.com/item?id=50956530)
+18. [CockroachDB的新版本将转为闭源](https://www.cockroachlabs.com/blog/source-code-protection/) · [HN](https://news.ycombinator.com/item?id=50957123)
+19. [使用新的LiteRT加速器在桌面端更快运行Gemma 4](https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/) · [HN](https://news.ycombinator.com/item?id=50952346)
+20. [日本北海道以东7.1级地震](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive) · [HN](https://news.ycombinator.com/item?id=50955630)
+21. [Redis确认GitHub遭入侵：账户被劫持影响签名密钥](https://knoxcall.com/blog/article/redis-github-breach-package-signing-key) · [HN](https://news.ycombinator.com/item?id=50957204)
+22. [GTA VI现可在Linux上以30帧运行](https://portwatch-vi.xyz/) · [HN](https://news.ycombinator.com/item?id=50957790)
+23. [我今天从谷歌辞职了。我领导AI可解释性团队三年了。](https://twitter.com/NeelNanda5/status/2134011578966216936) · [HN](https://news.ycombinator.com/item?id=50956920)
+24. [问HN：在AI时代，许可证的意义何在？](https://news.ycombinator.com/item?id=50954030) · [HN](https://news.ycombinator.com/item?id=50954030)
+25. [美国主要零售商在消费者测试出现问题后下架AI聊天机器人玩具](https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc) · [HN](https://news.ycombinator.com/item?id=50955160)
+26. [Immich v4.0](https://immich.app/blog/v4.0.0-release) · [HN](https://news.ycombinator.com/item?id=50957839)
+27. [邦戈猫](https://bongo.cat/) · [HN](https://news.ycombinator.com/item?id=50956647)
+28. [双子座氦气](https://docs.cloud.google.com/gemini/platform/models/gemini/helium) · [HN](https://news.ycombinator.com/item?id=50953462)
+29. [周二，哥伦比亚发生一起爆炸无人机袭击事件，造成50多人受伤。](https://www.razon.com.mx/mundo/2026/12/15/ataque-con-drones-explosivos-hoy-martes-en-colombia-deja-mas-de-50-heridos/) · [HN](https://news.ycombinator.com/item?id=50954298)
+30. [在Wolfram语言会话中使用苹果的基础模型](https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659) · [HN](https://news.ycombinator.com/item?id=50951473)
 
 </details>
