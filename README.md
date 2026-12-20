@@ -53,13 +53,13 @@
 
 ### Latest on Vibe Research
 
-**2026-12-19** · [vibe-research.pages.dev](https://vibe-research.pages.dev) · [KrabsWong/vibe-research](https://github.com/KrabsWong/vibe-research)
+**2026-12-20** · [vibe-research.pages.dev](https://vibe-research.pages.dev) · [KrabsWong/vibe-research](https://github.com/KrabsWong/vibe-research)
 
-1. **[上下文压缩的工程全貌：从 KV Cache 前缀匹配到滚动摘要](https://vibe-research.pages.dev/research/x-chengyongru-ok-x-14b62f6d9d2a/readme/)** · 2026-12-19  
+1. **[Anthropic 扩展 AI 研究安全防护：预训练封锁、训练侧限能与治理边界](https://vibe-research.pages.dev/research/expanding-our-safeguards-on-ai-research-anthropic-d6aa18c5f02f/readme/)** · 2026-12-20  
+   Anthropic 宣布自下一款 Opus 模型起封锁 Claude 的 LLM 预训练研究，并通过训练侧调整放缓模型在 AI…
+
+2. **[上下文压缩的工程全貌：从 KV Cache 前缀匹配到滚动摘要](https://vibe-research.pages.dev/research/x-chengyongru-ok-x-14b62f6d9d2a/readme/)** · 2026-12-19  
    拆解一篇关于 LLM Agent 上下文压缩的长文：为什么滑动窗口会摧毁 KV Cache、如何用“追加式摘要”蹭到…
 
-2. **[Persistent 模式：从控制模型思考多久，到让模型自己决定何时值得思考](https://vibe-research.pages.dev/research/x-chengyongru-persistent-x-8ed1ccb4d4e6/readme/)** · 2026-12-19  
+3. **[Persistent 模式：从控制模型思考多久，到让模型自己决定何时值得思考](https://vibe-research.pages.dev/research/x-chengyongru-persistent-x-8ed1ccb4d4e6/readme/)** · 2026-12-19  
    拆解 OpenAI Responses API 中 persistent reasoning 模式的设计逻辑：为何长度上限与 reasoning…
-
-3. **[LLM 后训练与强化学习：从零讲起的机制、数字与失效模式](https://vibe-research.pages.dev/research/x-shani-singh-llm-post-training-and-rl-from-the-ground-up-in-depth-x-234f46c2b696/readme/)** · 2026-12-19  
-   一份以 Qwen2.5-0.5B 小规模实验为据的后训练/RL 深度指南精读：拆解 SFT、奖励模型与 beta、RLVR 验…
