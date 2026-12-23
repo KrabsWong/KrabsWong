@@ -3,51 +3,51 @@
 
 ### Today on Hacker News
 
-**2026-12-21** · [tldr-24.krabs.wang](https://tldr-24.krabs.wang) · [KrabsWong/tldr-hackernews-24](https://github.com/KrabsWong/tldr-hackernews-24)
+**2026-12-22** · [tldr-24.krabs.wang](https://tldr-24.krabs.wang) · [KrabsWong/tldr-hackernews-24](https://github.com/KrabsWong/tldr-hackernews-24)
 
-1. **[这不是回报他人所学的好方式](https://twitter.com/arthurmensch/status/2134902728568774739)** · [HN](https://news.ycombinator.com/item?id=50988103)  
-   Mistral CEO Arthur Mensch 在 X 上批评 Anthropic 计划在下一代 Claude Opus 中阻止 AI 预训练研究…
+1. **[问HN：有没有办法增加一个非AI的首页？](https://news.ycombinator.com/item?id=51004044)** · [HN](https://news.ycombinator.com/item?id=51004044)  
+   Ask HN: Any way we could have an additional, non-AI frontpage?
 
-2. **[Opus 5.6 和 Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)** · [HN](https://news.ycombinator.com/item?id=50995718)  
-   Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，两者在编程、分析和设计方面能力提升，并针对…
+2. **[Mistral发现：科学家手中的前沿AI](https://mistral.ai/news/mistral-discovery/)** · [HN](https://news.ycombinator.com/item?id=51008586)  
+   Mistral AI宣布成立Mistral Discovery研究团队，汇集领域科学家、AI研究人员和工程师，致力于通过开放…
 
-3. **[我希望Anthropic不要终结我们的好运。](https://simmsreeve.com/blog/lucky/)** · [HN](https://news.ycombinator.com/item?id=50991352)  
-   作者认为，AI 和 LLM 的出现依赖一系列偶然的历史条件，包括科研公开共享、公共资助、互联网普及、GPU…
+3. **[星舰捕获](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt)** · [HN](https://news.ycombinator.com/item?id=51012156)  
+   SpaceX于12月22日在得克萨斯州星舰基地成功用发射塔机械臂捕获星舰飞船上级，此前超重型助推器已在发…
 
-4. **[圆周漫游](https://pi.dev/roam)** · [HN](https://news.ycombinator.com/item?id=50993391)  
-   Pi Roam 是一个共享空间，用于围绕个人工作、生活和娱乐方式构建软件，可打造定制编码代理、共享的代…
+4. **[苹果M1-M6芯片上的Linux](https://aurorasilicon.org/)** · [HN](https://news.ycombinator.com/item?id=51006486)  
+   Aurora Silicon 是一个面向 Apple Silicon Mac 的开源平台，提供多个 Linux 发行版的安装器，并适配内…
 
-5. **[目前没有理由使用Fable 5.2或Opus 5.5](https://micjm.com/blog/fable-5-2-and-opus-5-5/)** · [HN](https://news.ycombinator.com/item?id=50994244)  
-   文章依据 Agent Duel 排行榜，从质量、单任务成本和单任务耗时三个维度比较模型，认为 Opus 5.5 和…
+5. **[Claude Opus 5.6 默认要求数据保留](https://claude.com/changelog/claude-opus-5-6-data-retention)** · [HN](https://news.ycombinator.com/item?id=51009951)  
+   Claude Opus 5.6 在 Claude Platform 上默认启用数据保留：自助服务客户的数据由 Anthropic 或云服务…
 
 <details>
 <summary>查看更多今日条目（共 30 篇）</summary>
 
-6. [OpenAI 航海家](https://openai.com/index/voyager/) · [HN](https://news.ycombinator.com/item?id=50990681)
-7. [不要取消订阅，开源你的追踪数据](https://www.jonat.li/writing/share-your-traces) · [HN](https://news.ycombinator.com/item?id=50997088)
-8. [Meta 窥探 Muse 对话](https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html) · [HN](https://news.ycombinator.com/item?id=50989599)
-9. [致力于Servo并为所有人改进网络平台](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/) · [HN](https://news.ycombinator.com/item?id=50988234)
-10. [Claude破坏了最新的Strata发布？](https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235) · [HN](https://news.ycombinator.com/item?id=50994725)
-11. [谷歌Antigravity登陆安卓和iOS](https://antigravity.google/blog/antigravity-mobile/) · [HN](https://news.ycombinator.com/item?id=50994007)
-12. [GPT‑Ada助力物理学家在数十年难题上取得进展](https://openai.com/index/gpt-ada-physics/) · [HN](https://news.ycombinator.com/item?id=50990663)
-13. [研究发现大脑几乎能立即适应机器人“第三拇指”](https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds) · [HN](https://news.ycombinator.com/item?id=50989948)
-14. [问HN：那么，改进在哪里？](https://news.ycombinator.com/item?id=50993690) · [HN](https://news.ycombinator.com/item?id=50993690)
-15. [上传你的代理日志以加速开源LLM研究](https://commontraces.org/) · [HN](https://news.ycombinator.com/item?id=50996047)
-16. [skills.sh上有4000个恶意代理技能传播Windows信息窃取程序](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) · [HN](https://news.ycombinator.com/item?id=50992330)
-17. [Darktable 5.8](https://www.darktable.org/2026/12/darktable-5.8.0-released/) · [HN](https://news.ycombinator.com/item?id=50991037)
-18. [反奇点](https://www.math.columbia.edu/~woit/wordpress/?p=16057) · [HN](https://news.ycombinator.com/item?id=50991498)
-19. [我不担心数学的未来](https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/) · [HN](https://news.ycombinator.com/item?id=50989626)
-20. [解放固件](https://freethefirmware.org/) · [HN](https://news.ycombinator.com/item?id=50987260)
-21. [一位蛋白质折叠专家想和数学家谈谈](https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/) · [HN](https://news.ycombinator.com/item?id=50991112)
-22. [星舰第16次飞行](https://www.spacex.com/launches/starship-flight-16) · [HN](https://news.ycombinator.com/item?id=50997451)
-23. [Claude Opus 5.6 与 Claude Sonnet 5.6 系统卡 \[pdf\]](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf) · [HN](https://news.ycombinator.com/item?id=50995436)
-24. [我们调查现代奴隶制四年，情况更糟\[视频\]](https://www.youtube.com/watch?v=A2WoI4e50XU) · [HN](https://news.ycombinator.com/item?id=50987861)
-25. [葡萄牙最大银行遭网络攻击后关闭网站和应用](https://www.cgd.pt/) · [HN](https://news.ycombinator.com/item?id=50997270)
-26. [ActionMeshV2：面向长4D生成的自监督3D形状分解](https://actionmeshv2.rsabathier.com/) · [HN](https://news.ycombinator.com/item?id=50989370)
-27. [英伟达与SpaceX加入前沿模型论坛](https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/) · [HN](https://news.ycombinator.com/item?id=50995231)
-28. [失落的约翰·勒卡雷中篇小说，主角乔治·斯迈利，在牛津被发现](https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford) · [HN](https://news.ycombinator.com/item?id=50994499)
-29. [Meta被指通过Anna's Archive传播82TB盗版书籍，规模空前](https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months) · [HN](https://news.ycombinator.com/item?id=50998128)
-30. [Opus 5.6 无法编写分词器](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) · [HN](https://news.ycombinator.com/item?id=50999227)
+6. [子宫内膜异位症：一种类癌症现象](https://www.intechopen.com/chapters/1241764) · [HN](https://news.ycombinator.com/item?id=51006911)
+7. [问HN：你打算在工作中停止使用Claude吗？](https://news.ycombinator.com/item?id=51010756) · [HN](https://news.ycombinator.com/item?id=51010756)
+8. [博世推出官方热泵API，支持本地和远程访问](https://developer.bosch-homecomfortgroup.com/) · [HN](https://news.ycombinator.com/item?id=51005157)
+9. [Astra拒绝编写代码](https://news.ycombinator.com/item?id=51004152) · [HN](https://news.ycombinator.com/item?id=51004152)
+10. [在/newest上为有趣的故事点赞](https://news.ycombinator.com/item?id=51008888) · [HN](https://news.ycombinator.com/item?id=51008888)
+11. [OpenRouter推出“已验证ZDR”](https://openrouter.ai/blog/announcements/verified-zdr/) · [HN](https://news.ycombinator.com/item?id=51012951)
+12. [我不 consent 被 AI 公司统治](https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/) · [HN](https://news.ycombinator.com/item?id=51011848)
+13. [血——编程语言](https://github.com/anomalyco/blood) · [HN](https://news.ycombinator.com/item?id=51013015)
+14. [Anthropic正加速解决“信任”问题](https://news.ycombinator.com/item?id=51010557) · [HN](https://news.ycombinator.com/item?id=51010557)
+15. [Anthropic的新语言Rattle：70%来自开源，净新增代码不足6%？](https://www.garygitton.com/notes/rattle-lineage-audit) · [HN](https://news.ycombinator.com/item?id=51010508)
+16. [人工智能对气候的影响比之前所知的更糟](https://skepticalscience.com/ai-worse-for-climate.html) · [HN](https://news.ycombinator.com/item?id=51013474)
+17. [谷歌让Gemini重回前沿](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/) · [HN](https://news.ycombinator.com/item?id=51012173)
+18. [问 HN：2026年你读过的最好的书是哪本？](https://news.ycombinator.com/item?id=51008021) · [HN](https://news.ycombinator.com/item?id=51008021)
+19. [OpenWrt 25.12.7 修复严重漏洞](https://lwn.net/Articles/1115634/) · [HN](https://news.ycombinator.com/item?id=51006467)
+20. [你可能想训练自己的决策模型](https://www.gradiated.com/library/train-your-own-decision-model/) · [HN](https://news.ycombinator.com/item?id=51009503)
+21. [Anthropic的加密笔记](https://github.com/anthropics/crypto-notes) · [HN](https://news.ycombinator.com/item?id=51012335)
+22. [小礼物：Inboxctl](https://xlii.space/eng/little-gift-inboxctl/) · [HN](https://news.ycombinator.com/item?id=51004507)
+23. [网络攻击迫使日本三得利公司暂停酒类和食品发货](https://japannews.yomiuri.co.jp/business/companies/20261211-363556/) · [HN](https://news.ycombinator.com/item?id=51010736)
+24. [Codeberg上的Forgejo仓库可能已遭入侵](https://codeberg.org/forgejo/forgejo/commit/c22889bd39944392f81d00c0c02f348f86350047) · [HN](https://news.ycombinator.com/item?id=51011081)
+25. [手工构建的语言模型](https://www.vals.ai/research/hand-built-language-model) · [HN](https://news.ycombinator.com/item?id=51005287)
+26. [ICE正在建立一个实时追踪美国司机的监控系统](https://www.independent.co.uk/news/world/americas/ice-intelligence-surveillance-system-trump-b3106364.html) · [HN](https://news.ycombinator.com/item?id=51008815)
+27. [Show HN：原生 macOS Immich 应用](https://semblense.ricobeck.de) · [HN](https://news.ycombinator.com/item?id=51008514)
+28. [美国医院力推AI，护士称其让一切变得更糟](https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns) · [HN](https://news.ycombinator.com/item?id=51008187)
+29. [Mistral推出新顶级套餐：Vibe使用费1800美元](https://mistral.ai/pricing/) · [HN](https://news.ycombinator.com/item?id=51014479)
+30. [秘密逮捕在美国一直很罕见——直到现在](https://www.themarshallproject.org/2026/12/19/ice-public-police-jail-arrest) · [HN](https://news.ycombinator.com/item?id=51005458)
 
 </details>
 
