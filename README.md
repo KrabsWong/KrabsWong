@@ -53,13 +53,13 @@
 
 ### Latest on Vibe Research
 
-**2026-12-26** · [vibe-research.pages.dev](https://vibe-research.pages.dev) · [KrabsWong/vibe-research](https://github.com/KrabsWong/vibe-research)
+**2026-12-27** · [vibe-research.pages.dev](https://vibe-research.pages.dev) · [KrabsWong/vibe-research](https://github.com/KrabsWong/vibe-research)
 
-1. **[我视野里的下一代存算分离 Agent Sandbox Infra](https://vibe-research.pages.dev/research/x-max-xu-agent-sandbox-infra-x-31deeb5cc0f2/readme/)** · 2026-12-26  
-   从「File System 是 Agent State 的一部分」出发，拆解 Always-On Workspace 与按需附着 Compute 两个…
+1. **[一个时代的终结：Agent 驱动开发、护城河消失与软件产业的重构](https://vibe-research.pages.dev/research/end-of-an-era-e7303f459838/readme/)** · 2026-12-27  
+   资深 Apple 平台开发者以 2026 年全年的一手实验为线索，记录 agent 驱动开发如何让逆向、移植与游戏…
 
 2. **[为什么 Agent 需要持久化运行环境：Fly.io Sprites 2.0 深度拆解](https://vibe-research.pages.dev/research/agent-fly-io-sprites-gaocegege-6ef2b4d8c6cc/readme/)** · 2026-12-26  
    从 Muse、Instinct、Today 等个人 Agent 的运行诉求出发，拆解 Fly.io Sprites 2.0 的 Inside-out 编…
 
-3. **[面向人类注意力的 Harness 工程：MiniMax Bunny 常驻工作管家机制拆解](https://vibe-research.pages.dev/research/x-shijie-xie-harness-minimax-bunny-x-a4b3d61acbe3/readme/)** · 2026-12-26  
-   拆解 MiniMax Code 常驻 AI 工作管家 Bunny 的四块核心机制——Inbox/Outbox 事件驱动常驻底座、软硬异…
+3. **[我视野里的下一代存算分离 Agent Sandbox Infra](https://vibe-research.pages.dev/research/x-max-xu-agent-sandbox-infra-x-31deeb5cc0f2/readme/)** · 2026-12-26  
+   从「File System 是 Agent State 的一部分」出发，拆解 Always-On Workspace 与按需附着 Compute 两个…
