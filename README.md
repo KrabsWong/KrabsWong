@@ -55,11 +55,11 @@
 
 **2026-12-26** · [vibe-research.pages.dev](https://vibe-research.pages.dev) · [KrabsWong/vibe-research](https://github.com/KrabsWong/vibe-research)
 
-1. **[面向人类注意力的 Harness 工程：MiniMax Bunny 常驻工作管家机制拆解](https://vibe-research.pages.dev/research/x-shijie-xie-harness-minimax-bunny-x-a4b3d61acbe3/readme/)** · 2026-12-26  
+1. **[我视野里的下一代存算分离 Agent Sandbox Infra](https://vibe-research.pages.dev/research/x-max-xu-agent-sandbox-infra-x-31deeb5cc0f2/readme/)** · 2026-12-26  
+   从「File System 是 Agent State 的一部分」出发，拆解 Always-On Workspace 与按需附着 Compute 两个…
+
+2. **[为什么 Agent 需要持久化运行环境：Fly.io Sprites 2.0 深度拆解](https://vibe-research.pages.dev/research/agent-fly-io-sprites-gaocegege-6ef2b4d8c6cc/readme/)** · 2026-12-26  
+   从 Muse、Instinct、Today 等个人 Agent 的运行诉求出发，拆解 Fly.io Sprites 2.0 的 Inside-out 编…
+
+3. **[面向人类注意力的 Harness 工程：MiniMax Bunny 常驻工作管家机制拆解](https://vibe-research.pages.dev/research/x-shijie-xie-harness-minimax-bunny-x-a4b3d61acbe3/readme/)** · 2026-12-26  
    拆解 MiniMax Code 常驻 AI 工作管家 Bunny 的四块核心机制——Inbox/Outbox 事件驱动常驻底座、软硬异…
-
-2. **[M 理论中的前沿 de Sitter 模型：双层稳定化、KK 稳定性与 AI 辅助构造](https://vibe-research.pages.dev/research/contents-a54611b66200/readme/)** · 2026-12-23  
-   精读 arXiv 论文《A Frontier de Sitter model in M theory》，梳理其 OM5 平面、扭环面与 E8 墙构成…
-
-3. **[Anthropic 扩展 AI 研究安全防护：预训练封锁、训练侧限能与治理边界](https://vibe-research.pages.dev/research/expanding-our-safeguards-on-ai-research-anthropic-d6aa18c5f02f/readme/)** · 2026-12-20  
-   Anthropic 宣布自下一款 Opus 模型起封锁 Claude 的 LLM 预训练研究，并通过训练侧调整放缓模型在 AI…
