@@ -53,13 +53,13 @@
 
 ### Latest on Vibe Research
 
-**2026-12-27** · [vibe-research.pages.dev](https://vibe-research.pages.dev) · [KrabsWong/vibe-research](https://github.com/KrabsWong/vibe-research)
+**2026-12-28** · [vibe-research.pages.dev](https://vibe-research.pages.dev) · [KrabsWong/vibe-research](https://github.com/KrabsWong/vibe-research)
 
-1. **[一个时代的终结：Agent 驱动开发、护城河消失与软件产业的重构](https://vibe-research.pages.dev/research/end-of-an-era-e7303f459838/readme/)** · 2026-12-27  
+1. **[Tool Calling 与 Code Mode：从 JSON Schema 展开到可执行代码沙箱的演进与取舍](https://vibe-research.pages.dev/research/tool-calling-code-mode-gaocegege-8615341bcbab/readme/)** · 2026-12-28  
+   梳理 Programmatic Tool Calling（Code Mode）从 PAL、CodeAct 到 Bash/CLI、V8 Isolate、进程内…
+
+2. **[一个时代的终结：Agent 驱动开发、护城河消失与软件产业的重构](https://vibe-research.pages.dev/research/end-of-an-era-e7303f459838/readme/)** · 2026-12-27  
    资深 Apple 平台开发者以 2026 年全年的一手实验为线索，记录 agent 驱动开发如何让逆向、移植与游戏…
 
-2. **[为什么 Agent 需要持久化运行环境：Fly.io Sprites 2.0 深度拆解](https://vibe-research.pages.dev/research/agent-fly-io-sprites-gaocegege-6ef2b4d8c6cc/readme/)** · 2026-12-26  
+3. **[为什么 Agent 需要持久化运行环境：Fly.io Sprites 2.0 深度拆解](https://vibe-research.pages.dev/research/agent-fly-io-sprites-gaocegege-6ef2b4d8c6cc/readme/)** · 2026-12-26  
    从 Muse、Instinct、Today 等个人 Agent 的运行诉求出发，拆解 Fly.io Sprites 2.0 的 Inside-out 编…
-
-3. **[我视野里的下一代存算分离 Agent Sandbox Infra](https://vibe-research.pages.dev/research/x-max-xu-agent-sandbox-infra-x-31deeb5cc0f2/readme/)** · 2026-12-26  
-   从「File System 是 Agent State 的一部分」出发，拆解 Always-On Workspace 与按需附着 Compute 两个…
