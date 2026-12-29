@@ -3,51 +3,51 @@
 
 ### Today on Hacker News
 
-**2026-12-27** · [tldr-24.krabs.wang](https://tldr-24.krabs.wang) · [KrabsWong/tldr-hackernews-24](https://github.com/KrabsWong/tldr-hackernews-24)
+**2026-12-28** · [tldr-24.krabs.wang](https://tldr-24.krabs.wang) · [KrabsWong/tldr-hackernews-24](https://github.com/KrabsWong/tldr-hackernews-24)
 
-1. **[过河拆桥，锁死未来](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)** · [HN](https://news.ycombinator.com/item?id=51074546)  
-   作者认为AI本应像过去的计算技术一样成为平等化工具，但Anthropic和OpenAI等前沿实验室正以安全为名限…
+1. **[Anthropic工程师确认在Claude Desktop中植入木马](https://twitter.com/addyosmani/status/2137276318526148657)** · [HN](https://news.ycombinator.com/item?id=51080837)  
+   Reddit 和 Hacker News 的讨论称，Claude Desktop 随附了一个约 255 KB 的加密二进制文件，本地没有解…
 
-2. **[针对SHA-512的新碰撞攻击](https://eprint.iacr.org/2026/3595)** · [HN](https://news.ycombinator.com/item?id=51072633)  
-   New Collision Attacks on SHA-512
+2. **[我累了](https://news.ycombinator.com/item?id=51083345)** · [HN](https://news.ycombinator.com/item?id=51083345)  
+   评论中有人担忧，资本聚合者日益高效后，普通人的需求会被边缘化，若其掌控生产资料，交换将更困难…
 
-3. **[日本年度词汇为“gyurareru”，意指因AI而失业](https://www.nippon.com/en/articles/-/58275)** · [HN](https://news.ycombinator.com/item?id=51072023)  
-   日本三省堂将网络流行语“ギュられる”（gyurareru）选为2026年度词汇，该词由“奇点”（singularity）的…
+3. **[Anthropic正在窃取研究人员的工作并封禁他们的账户？](https://twitter.com/centendwiz/status/2137249654743941211)** · [HN](https://news.ycombinator.com/item?id=51086611)  
+   该帖称，过去一周全球学术界出现所谓“#DeClaude”浪潮，并列举研究人员使用Claude时遇到的问题：首尔大…
 
-4. **[朝日Linux进展 Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/)** · [HN](https://news.ycombinator.com/item?id=51072336)  
-   Asahi Linux 发布 Linux 7.4 进展报告，介绍 M5 设备初始 DeviceTree、M3 SoC 的 CPU 操作点信息等上…
+4. **[是时候去Claude化了](https://de-claude.net/)** · [HN](https://news.ycombinator.com/item?id=51093837)  
+   DeClaude 是一个独立社区追踪网站，呼吁用户取消 Claude 订阅并将工作迁移到其他工具。网站汇总了与…
 
-5. **[JSON黄：GPU上解析JSON的算法](http://chunkofcoal.com/posts/gpu-json/)** · [HN](https://news.ycombinator.com/item?id=51075712)  
-   文章介绍在 GPU 上解析 JSON 的算法系列第一部分，目标是把字节序列转换为扁平 JSON token 数组，并概…
+5. **[美国已对古巴发动军事打击](https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military)** · [HN](https://news.ycombinator.com/item?id=51084326)  
+   美国军方周一凌晨对哈瓦那一处军事设施发动空袭，特朗普称古巴正在发展无人机和鱼雷武器库，对美国构…
 
 <details>
 <summary>查看更多今日条目（共 30 篇）</summary>
 
-6. [问HN：你最喜欢的深刻、优雅或美妙的解释是什么？](https://news.ycombinator.com/item?id=51073273) · [HN](https://news.ycombinator.com/item?id=51073273)
-7. [英伟达AI芯片占全球EUV产能6-9%，较2023年的1%有所增长](https://epoch.ai/data-insights/nvidia-euv-capacity-share) · [HN](https://news.ycombinator.com/item?id=51073598)
-8. [Tinyapps.org：Windows和Mac小于1.44MB软件目录](https://tinyapps.org/) · [HN](https://news.ycombinator.com/item?id=51073734)
-9. [他曾是全球头号通缉犯之一，于是买下了一个西非国家。](https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country) · [HN](https://news.ycombinator.com/item?id=51072509)
-10. [Dav1d 1.6.0 协和](https://jbkempf.com/blog/2026/dav1d-1.6.0/) · [HN](https://news.ycombinator.com/item?id=51071146)
-11. [新型粪便检测可发现90%的结直肠癌病例](https://www.sciencedaily.com/releases/2026/12/261220230524.htm) · [HN](https://news.ycombinator.com/item?id=51076855)
-12. [元分析揭示哪些措施有效哪些无效，以减少犯罪和暴力](https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and) · [HN](https://news.ycombinator.com/item?id=51070087)
-13. [模范公民：第40届混沌通信大会](https://events.ccc.de/congress/2026/infos/startpage.html) · [HN](https://news.ycombinator.com/item?id=51074580)
-14. [Dither是一种用于创意编程的编程语言](https://dither-lang.netlify.app/) · [HN](https://news.ycombinator.com/item?id=51070142)
-15. [Gemini专用密码分析保障措施](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) · [HN](https://news.ycombinator.com/item?id=51074534)
-16. [OSAI防御](https://osaidefense.org/) · [HN](https://news.ycombinator.com/item?id=51070257)
-17. [AI债务保险成本飙升至创纪录水平](https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de) · [HN](https://news.ycombinator.com/item?id=51077249)
-18. [英特尔GPU D270：软件已为不断演进的AI模型做好准备](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html) · [HN](https://news.ycombinator.com/item?id=51070459)
-19. [Windows 3.1源代码泄露](https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/) · [HN](https://news.ycombinator.com/item?id=51075782)
-20. [丰田称其全固态电动汽车电池将于2027年或2028年问世](https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/) · [HN](https://news.ycombinator.com/item?id=51068653)
-21. [“再见，世界”——编程的葬礼](https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/) · [HN](https://news.ycombinator.com/item?id=51073170)
-22. [WorldFlow——表征空间中的大规模文本到视频生成](https://tianxingwu.github.io/pages/WorldFlow/) · [HN](https://news.ycombinator.com/item?id=51070392)
-23. [完整的伯奇和斯温纳顿-戴尔猜想](https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026) · [HN](https://news.ycombinator.com/item?id=51072320)
-24. [阻止机器人访问网站的动漫女孩](https://www.keyspace.blog/p/the-anime-girl-protecting-websites) · [HN](https://news.ycombinator.com/item?id=51077295)
-25. [2027年AI不会做的事](https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027) · [HN](https://news.ycombinator.com/item?id=51077159)
-26. [什么是变异测试？](https://stryker-mutator.io/docs/) · [HN](https://news.ycombinator.com/item?id=51071138)
-27. [离线2026年IRS附表C银行CSV分类器](https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer) · [HN](https://news.ycombinator.com/item?id=51069516)
-28. [问HN：AI会有什么气味？](https://news.ycombinator.com/item?id=51069669) · [HN](https://news.ycombinator.com/item?id=51069669)
-29. [主体软件：朝鲜IT工作者的日常软件 \[视频\]](https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers) · [HN](https://news.ycombinator.com/item?id=51075346)
-30. [Show HN：一款ESP32汽车仪表](https://github.com/zhengnanli/round-gauge) · [HN](https://news.ycombinator.com/item?id=51069573)
+6. [美国对古巴发动空袭](https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1) · [HN](https://news.ycombinator.com/item?id=51083354)
+7. [写作促进思考](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/) · [HN](https://news.ycombinator.com/item?id=51081074)
+8. [用Three.js制作黏土动画](https://github.com/fournarin/claymation) · [HN](https://news.ycombinator.com/item?id=51090336)
+9. [检查Claude的木马是否在你的设备上运行](https://github.com/LayoutXML/Umber-Finch-check) · [HN](https://news.ycombinator.com/item?id=51093851)
+10. [Linux 手册页因缺乏资金而不再维护](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/) · [HN](https://news.ycombinator.com/item?id=51093501)
+11. [OpenSSH 10.7](https://www.openssh.org/releasenotes.html) · [HN](https://news.ycombinator.com/item?id=51087429)
+12. [我对游戏放弃了](https://ivysly.com/blog/i-give-up-on-games) · [HN](https://news.ycombinator.com/item?id=51085372)
+13. [Ansible官方注册表重大泄露](https://lava.security/blog/ansible-galaxy-compromise) · [HN](https://news.ycombinator.com/item?id=51090466)
+14. [科学家发现了蜜蜂所需的缺失营养素，使蜂群数量提升高达15倍](https://www.sciencedaily.com/releases/2026/12/261220203223.htm) · [HN](https://news.ycombinator.com/item?id=51085572)
+15. [有人GPT——人类取代AI](https://somebodygpt.com/) · [HN](https://news.ycombinator.com/item?id=51086663)
+16. [Anthropic试图在HN上隐藏关于Claude终止权限的提交](https://news.ycombinator.com/item?id=51080871) · [HN](https://news.ycombinator.com/item?id=51080871)
+17. [SpaceX的奥德赛：破解星链用户终端](https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/) · [HN](https://news.ycombinator.com/item?id=51086990)
+18. [万智牌与龙与地下城员工已成立工会](https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory) · [HN](https://news.ycombinator.com/item?id=51089303)
+19. [欺诈——Anthropic耻辱墙](https://edison-land.github.io/fraude/?lang=en) · [HN](https://news.ycombinator.com/item?id=51093899)
+20. [杰弗里·辛顿希望禁止开放权重](https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban) · [HN](https://news.ycombinator.com/item?id=51090253)
+21. [告诉HN：我仍然不信服](https://news.ycombinator.com/item?id=51092820) · [HN](https://news.ycombinator.com/item?id=51092820)
+22. [2027年哪些作品将进入公有领域？](https://publicdomainreview.org/features/entering-the-public-domain/2027/) · [HN](https://news.ycombinator.com/item?id=51092981)
+23. [亚利桑那大学系统因网络安全事件瘫痪](https://it.arizona.edu/incident) · [HN](https://news.ycombinator.com/item?id=51081476)
+24. [一位DeepSeek工程师的思维](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer) · [HN](https://news.ycombinator.com/item?id=51093131)
+25. [NetHack 5.0.1](https://www.nethack.org/common/index.html) · [HN](https://news.ycombinator.com/item?id=51084462)
+26. [基本上](https://www.qbasically.com/) · [HN](https://news.ycombinator.com/item?id=51089265)
+27. [加入思考机器](https://www.andyrdt.com/posts/joining-thinking-machines) · [HN](https://news.ycombinator.com/item?id=51084032)
+28. [FastAPI现已支持MCP（由FastMCP提供支持）](https://fastapi.tiangolo.com/tutorial/mcp/) · [HN](https://news.ycombinator.com/item?id=51086720)
+29. [与Astra和Fable对弈国际象棋](https://alexandershov.github.io/playing-chess-with-astra-and-fable/) · [HN](https://news.ycombinator.com/item?id=51083908)
+30. [中国护照签发证书中的不安全RSA密钥](https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html) · [HN](https://news.ycombinator.com/item?id=51085553)
 
 </details>
 
