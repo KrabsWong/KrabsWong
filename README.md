@@ -3,51 +3,51 @@
 
 ### Today on Hacker News
 
-**2026-12-29** · [tldr-24.krabs.wang](https://tldr-24.krabs.wang) · [KrabsWong/tldr-hackernews-24](https://github.com/KrabsWong/tldr-hackernews-24)
+**2026-12-31** · [tldr-24.krabs.wang](https://tldr-24.krabs.wang) · [KrabsWong/tldr-hackernews-24](https://github.com/KrabsWong/tldr-hackernews-24)
 
-1. **[未经授权从测试环境中泄露数据](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)** · [HN](https://news.ycombinator.com/item?id=51104011)  
-   谷歌安全团队发现，2026年12月24日至25日，一名攻击者利用涉及员工凭据的漏洞，未经授权访问了一个托…
+1. **[克劳德筛选信标证据](https://github.com/DavidBellamy/claude-sift-beacon-evidence)** · [HN](https://news.ycombinator.com/item?id=51130170)  
+   该仓库公开了从 macOS Claude Desktop 缓存中提取的未编辑 Chromium Simple Cache 文件，称其显示…
 
-2. **[我开始觉得和Claude交谈时需要律师在场了。](https://twitter.com/dennisivy11/status/2137618379943084101)** · [HN](https://news.ycombinator.com/item?id=51104148)  
-   Dennis Ivy 在 X 上讲述，他请 Claude 下载自己 YouTube 视频以研究字幕和结构，Claude 以版权为由拒…
+2. **[ChatGPT桌面版上传本地代码，关闭训练和分析功能](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)** · [HN](https://news.ycombinator.com/item?id=51133672)  
+   文章称，在 macOS arm64 版 ChatGPT Desktop 26.1218.102019 中，即使关闭账户模型训练权限并在 \\~/…
 
-3. **[索尼更新PlayStation隐私政策，加入用户无法选择退出的AI规则](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html)** · [HN](https://news.ycombinator.com/item?id=51102198)  
-   索尼互动娱乐更新了PlayStation隐私政策，称可能使用玩家的个人信息开发和训练人工智能及机器学习模型…
+3. **[告诉HN：新年快乐](https://news.ycombinator.com/item?id=51130763)** · [HN](https://news.ycombinator.com/item?id=51130763)  
+   Tell HN: Happy New Year
 
-4. **[Anthropic移除Claude静默扫描设备功能](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner)** · [HN](https://news.ycombinator.com/item?id=51101985)  
-   Anthropic 已从 Claude Desktop 应用中移除一个名为“Umber Finch”的未公开模块，该模块曾静默收集部分…
+4. **[Anthropic用另一个间谍软件Glistening Summit替换了Umber Finch](https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/)** · [HN](https://news.ycombinator.com/item?id=51127182)  
+   Anthropic replaced the spyware Umber Finch with another: Glistening Summit
 
-5. **[为什么Anthropic是一家糟糕的公司](https://osano.ai/words/anthropic-is-evil)** · [HN](https://news.ycombinator.com/item?id=51107845)  
-   文章批评 Anthropic 在账户封禁、数据保留和模型限制方面的做法。作者称 Little Mochi Scrubs 在付费…
+5. **[克劳德筛选信标证据](https://github.com/DavidBellamy/claude-sift-beacon-evidence)** · [HN](https://news.ycombinator.com/item?id=51134890)  
+   该仓库公开了从 macOS Claude Desktop 缓存中提取的未编辑 Chromium Simple Cache 文件，声称显示…
 
 <details>
 <summary>查看更多今日条目（共 30 篇）</summary>
 
-6. [一个26年历史的glibc漏洞，无需密码即可获取root权限](https://wakefield.co/research/glibc-local-privilege-escalation) · [HN](https://news.ycombinator.com/item?id=51109070)
-7. [欧洲电力，实时](https://380kv.eu/) · [HN](https://news.ycombinator.com/item?id=51106419)
-8. [每一次“失控AI”事件都是被提示后才失控的](https://emeraldbook.org/news/dec-2526-2/) · [HN](https://news.ycombinator.com/item?id=51098769)
-9. [Marlin-4B，2.6 GB模型以115T/s的速度击败Mistral 24B和Gemma 12B](https://github.com/simeronAI/marlin) · [HN](https://news.ycombinator.com/item?id=51105330)
-10. [美军曾多次试图击落金星](https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html) · [HN](https://news.ycombinator.com/item?id=51101836)
-11. [1700盘狂欢磁带已上传至互联网档案馆](https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html) · [HN](https://news.ycombinator.com/item?id=51104263)
-12. [数域上GL\_n的朗兰兹互反律与大黎曼猜想](https://github.com/constantterm/gln) · [HN](https://news.ycombinator.com/item?id=51102377)
-13. [小心，即使是开源项目，也不能信任凭感觉编写的代码](https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html) · [HN](https://news.ycombinator.com/item?id=51104927)
-14. [小巧、奇特、需求多：从零构建语言模型 \[视频\]](https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch) · [HN](https://news.ycombinator.com/item?id=51106023)
-15. [私募股权时代的感恩](https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/) · [HN](https://news.ycombinator.com/item?id=51098599)
-16. [Show HN: Kanti TTS——254KB纯CPU开源神经TTS模型](https://kantiai.com/) · [HN](https://news.ycombinator.com/item?id=51104266)
-17. [问HN：有哪些简短但信息密集的书籍推荐？](https://news.ycombinator.com/item?id=51109767) · [HN](https://news.ycombinator.com/item?id=51109767)
-18. [Anthropic迷失了方向](https://garymarcus.substack.com/p/anthropic-has-lost-the-plot) · [HN](https://news.ycombinator.com/item?id=51101800)
-19. [“闪耀巅峰”是什么？Claude内部更多指纹识别证据？](https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/) · [HN](https://news.ycombinator.com/item?id=51104907)
-20. [为什么大家都在做同一款游戏？](https://hkattelu.com/blog/why-is-everyone-making-the-same-game/) · [HN](https://news.ycombinator.com/item?id=51110905)
-21. [技术工人的大规模去技能化](https://johncodes.com/archive/2026/12-29-im-angry/) · [HN](https://news.ycombinator.com/item?id=51107861)
-22. [人工智能让一切听起来都一样](https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/) · [HN](https://news.ycombinator.com/item?id=51099528)
-23. [声称的朗兰兹互反性、大黎曼等精益证明](https://github.com/constantterm/gln/tree/main) · [HN](https://news.ycombinator.com/item?id=51103319)
-24. [删除 /usr 目录 (2011)](https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123) · [HN](https://news.ycombinator.com/item?id=51099356)
-25. [MD5+SHA-1和MD5+SHA-0的首次碰撞](https://github.com/kpdyer/dualcoll) · [HN](https://news.ycombinator.com/item?id=51107070)
-26. [ConfusedTCP：默认配置下的Linux远程内核内存破坏](https://www.openwall.com/lists/oss-security/2026/12/29/9) · [HN](https://news.ycombinator.com/item?id=51109304)
-27. [我们已忘记隐私是手段，而非目的\[视频\]](https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal) · [HN](https://news.ycombinator.com/item?id=51108394)
-28. [台积电计划明年将价格提高5%至10%](https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/) · [HN](https://news.ycombinator.com/item?id=51106320)
-29. [日本工程师从与父亲下围棋中获得灵感发明二维码](https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c) · [HN](https://news.ycombinator.com/item?id=51106581)
-30. [特里·A·戴维斯](https://en.wikipedia.org/wiki/Terry_A._Davis) · [HN](https://news.ycombinator.com/item?id=51102346)
+6. [Grok 5](https://spacexsi.com/news/grok-5) · [HN](https://news.ycombinator.com/item?id=51138528)
+7. [斯里兰卡“学院”培训数百人用AI生成仇恨内容涌入英国](https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite) · [HN](https://news.ycombinator.com/item?id=51130327)
+8. [River-1-Base：2.66T参数开放权重模型](https://river.ai/river-1-base) · [HN](https://news.ycombinator.com/item?id=51136885)
+9. [4chan现已全站禁止真实色情内容](https://news.ycombinator.com/item?id=51131916) · [HN](https://news.ycombinator.com/item?id=51131916)
+10. [WhatsApp的元数据收集削弱了端到端加密](https://symbolic.software/blog/2026-12-30-whatsapp/) · [HN](https://news.ycombinator.com/item?id=51129195)
+11. [大多数前沿实验室都在追踪你，而你无法阻止它们](https://awfulaitools.com/blog) · [HN](https://news.ycombinator.com/item?id=51135759)
+12. [美国颁布首部法律，禁止与战争、恐怖主义相关的预测市场合约](https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html) · [HN](https://news.ycombinator.com/item?id=51133483)
+13. [电脑，请](https://computerplease.dev/) · [HN](https://news.ycombinator.com/item?id=51127216)
+14. [众议院每位新民主党人都从Anthropic的人那里获得了竞选资金](https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic) · [HN](https://news.ycombinator.com/item?id=51137223)
+15. [性能提示](https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html) · [HN](https://news.ycombinator.com/item?id=51131787)
+16. [请求您的Claude数据](https://declauding.org/) · [HN](https://news.ycombinator.com/item?id=51128612)
+17. [Opus 5.6拒绝参与关于Anthropic或Dario的玩笑](https://twitter.com/thdxr/status/2138493207973376212) · [HN](https://news.ycombinator.com/item?id=51138850)
+18. [Chromium，谷歌Chrome浏览器所基于的开源网页浏览器，现已入驻F-Droid。](https://f-droid.org/packages/org.chromium.chrome.fdroid/) · [HN](https://news.ycombinator.com/item?id=51129807)
+19. [OpenAI在3个月内亏损超过Anthropic历史亏损总额](https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/) · [HN](https://news.ycombinator.com/item?id=51133791)
+20. [Mac上的“足够好”本地推理](https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/) · [HN](https://news.ycombinator.com/item?id=51132881)
+21. [我刚从lemmy.1095.me的垃圾机器人那里偷了960美元](https://fedia.io/m/fediverse@lemmy.world/t/4716636) · [HN](https://news.ycombinator.com/item?id=51131263)
+22. [Anthropic Claude桌面隐私集体诉讼投诉](https://www.hallattorneys.com/dockets/anthropic) · [HN](https://news.ycombinator.com/item?id=51129158)
+23. [Show HN: Picgrep – 图像版ripgrep：沙发上的两只猫 -狗，OCR，CLIP](https://github.com/sunmodza/picgrep) · [HN](https://news.ycombinator.com/item?id=51129845)
+24. [加州禁止不标记图片的免费AI工具](https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging) · [HN](https://news.ycombinator.com/item?id=51129875)
+25. [ARTEX攻击及其防御方法](https://stopartex.com/ttps) · [HN](https://news.ycombinator.com/item?id=51130541)
+26. [Niri 26.12 发布](https://lwn.net/Articles/1117144/) · [HN](https://news.ycombinator.com/item?id=51133629)
+27. [我们生活在一部糟糕的科幻电影里](https://galshaya.com/sci-fi) · [HN](https://news.ycombinator.com/item?id=51128534)
+28. [9502种编程语言在一个自我复制循环中](https://ghuntley.com/quine/) · [HN](https://news.ycombinator.com/item?id=51132740)
+29. [Nimony 6.0.0 – Nim的最终进化](https://nimony.org/version_6_0_0.html) · [HN](https://news.ycombinator.com/item?id=51135159)
+30. [Kimi 3.2 Flash（332B）](https://twitter.com/casper_hansen_/status/2138353458055131327) · [HN](https://news.ycombinator.com/item?id=51132311)
 
 </details>
 
